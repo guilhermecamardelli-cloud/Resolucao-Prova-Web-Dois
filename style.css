@@ -69,11 +69,12 @@ body {
     border: 2px solid #666;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
 }
 
 .item img {
-    width: 170px;
+    width: 140px;
+    margin-top: 20px;
 }
 
 
