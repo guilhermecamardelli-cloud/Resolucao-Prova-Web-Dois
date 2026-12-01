@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+
+.menu {
+    display: flex;
+    gap: 15px;
+}
+
+.botao {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    padding: 18px 30px;
+    border: 2px solid #444;
+}
+
+.ativo {
+    border-color: white;
+    text-decoration: underline;
+}
+
+
+.conteudo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.personagem img {
+    width: 400px;
+}
+
+.inventario {
+    width: 680px;
+}
+
+.inventario h2 {
+    font-weight: normal;
+    font-size: 34px;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #555;
+}
+
+
+.grade {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.item {
+    position: relative;
+    width: 210px;
+    height: 210px;
+    border: 2px solid #666;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item img {
+    width: 170px;
+}
+
+
+.quantidade {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    padding: 12px;
+    font-size: 26px;
+    color: green;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+
+.zerado {
+    color: red;
+}
+
+.equipado {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    border: 2px solid white;
+    border-radius: 50%;
+}
+
+.check {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    font-size: 34px;
+    color: #bbb;
+}
+
+
+.vazio {
+    border-style: dashed;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.vazio i {
+    font-size: 40px;
+}
