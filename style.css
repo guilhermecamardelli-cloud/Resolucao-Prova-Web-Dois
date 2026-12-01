@@ -72,8 +72,10 @@ body {
     align-items: flex-start;
 }
 
+
 .item img {
-    width: 140px;
+    max-width: 140px;
+    max-height: 120px;
     margin-top: 20px;
 }
 
